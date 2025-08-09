@@ -1,0 +1,6 @@
+{
+  "name": "Fortune Game Platform Replica",
+  "description": "A frontend replica of a gaming platform website. This application showcases a landing page with games, a user login system, and an admin dashboard. It is built using React, TypeScript, and Tailwind CSS for a modern, responsive user experience. Please note: This is a UI/UX demonstration and does not include a real backend, database, or PHP scripts.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
